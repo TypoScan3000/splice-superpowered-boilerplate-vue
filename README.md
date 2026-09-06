@@ -1,6 +1,6 @@
 # superpowered-boilerplate-vue
 
-A blank Vue project with teh Superpowered SDK wired in and ready to go.
+A blank Vue project with the Superpowered SDK wired in and ready to go.
 
 ## Project setup
 

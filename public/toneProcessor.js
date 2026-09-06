@@ -12,7 +12,7 @@ class SuperpoweredSingleGeneratorStageProcessor extends SuperpoweredWebAudio.Aud
     );
     this.generator.frequency = 440;
 
-    // Create an empty buffer o store the ouput of the mono generator. 2048 is the largest buffer size we'll need to deal with
+    // Create an empty buffer to store the output of the mono generator. 2048 is the largest buffer size we'll need to deal with
     this.genOutputBuffer = new this.Superpowered.Float32Buffer(2048);
   }
 
@@ -33,10 +33,10 @@ class SuperpoweredSingleGeneratorStageProcessor extends SuperpoweredWebAudio.Aud
 
     this.generator.generate(
         this.genOutputBuffer.pointer, // output, // Pointer to floating point numbers. 32-bit MONO output.
-        buffersize   // number of samples to generae
+        buffersize   // number of samples to generate
     );
 
-    // We now need to convert the mono signal from the generaor into he interleaved stereo format that the parent audio context requires.
+    // We now need to convert the mono signal from the generator into the interleaved stereo format that the parent audio context requires.
     this.Superpowered.Interleave(
         this.genOutputBuffer.pointer, // left mono input
         this.genOutputBuffer.pointer, // right mono input

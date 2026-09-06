@@ -40,7 +40,7 @@ export default {
     };
   },
   methods: {
-    //Instantite and initialize the Superpowered WebAssembly
+    //Instantiate and initialize the Superpowered WebAssembly
     async initialiseSuperpoweredWebAssembly() {
     // eslint-disable-next-line
       this.Superpowered = await SuperpoweredGlue.Instantiate(
